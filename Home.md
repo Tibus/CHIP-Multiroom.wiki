@@ -15,7 +15,7 @@ Vous pourrez même diffuser de la musique depuis un smartphone vers plusieurs ha
 
 # Marche à suivre
 1. [Materiel](./Matériel)
-2. [Configuration](Software_fr.md)
+2. [Configuration](./Configuration)
 3. [Utilisation individuelle](Airplay_fr.md)
 4. [Synchronisation des Haut-parleurs](Airfoil_fr.md)
 
